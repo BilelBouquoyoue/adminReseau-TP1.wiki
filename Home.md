@@ -7,5 +7,16 @@
 1. Ouvrir VMWare 
 2. Créer une nouvelle machine virtuelle
 3. Utilisez l'image ISO appropriée (à télécharger [ici](https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7)).
+4. Donnez un nom à la machine virtuelle et une taille pour ESXi. (Mettez 142GB si ce n'est pas déjà mis par défaut).
+5. Terminez en appuyant sur 'finish', la machine devrait se lancer et lancer l'installateur ESXi.
+6. Confirmez l'installation.
+7. Choisissez le disque dédié à l'installation (celui de 142GB mentionné ci-dessus).
+8. Choisissez la langue du clavier (French pour de l'Azerty).
+9. Définissez un mot de passe pour le root (Lettre, chiffre et symbole).
+10. Confirmez l'installation et relancer la machine virtuelle.
+11. Une page s'affiche avec une adresse ip.
+
+
+![image](https://user-images.githubusercontent.com/56070747/194966478-56252c79-e704-4741-b561-7c4022bc1a06.png)
 
 
