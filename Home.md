@@ -6,6 +6,6 @@
 
 1. Ouvrir VMWare 
 2. Créer une nouvelle machine virtuelle
-3. Utilisez l'image ISO appropriée (à télécharger [ici](https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7).
+3. Utilisez l'image ISO appropriée (à télécharger [ici](https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7)).
 
 
