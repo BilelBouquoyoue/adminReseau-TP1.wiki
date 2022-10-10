@@ -14,9 +14,15 @@
 8. Choisissez la langue du clavier (French pour de l'Azerty).
 9. Définissez un mot de passe pour le root (Lettre, chiffre et symbole).
 10. Confirmez l'installation et relancer la machine virtuelle.
-11. Une page s'affiche avec une adresse ip.
-
-
+11. Une page s'affiche avec une adresse IP.
 ![image](https://user-images.githubusercontent.com/56070747/194966478-56252c79-e704-4741-b561-7c4022bc1a06.png)
+
+### Création des machines virtuelles
+
+1. Entrez l'adresse IP, mentionnée à l'étape ci-dessus, dans votre navigateur.
+2. Connectez vous via les identifiants (root et MDP choisi précédemment).
+3. Rendez-vous dans l'onglet 'Machines virtuelles' et cliquez sur 'Créer/Enregistrer une machine virtuelle'.
+
+
 
 
