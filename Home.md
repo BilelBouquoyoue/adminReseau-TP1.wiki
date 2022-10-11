@@ -48,6 +48,10 @@
 ### Configuration du switch 
 
 1. Retournez sur VMWare ESXi et allez dans 'Mise en réseau'.
+
+![image](https://user-images.githubusercontent.com/56070747/195055455-2c532043-98ea-41ce-9362-393415012bdd.png)
+
+
 2. Ajoutez un groupe de ports.
 3. Nommez le et donnez lui un ID.
 4. Allez dans les paramètres des machines virtuelles.
