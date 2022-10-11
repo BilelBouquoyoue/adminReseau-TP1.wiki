@@ -1,1 +1,1 @@
-Auteur : Bouquoyoue Bilel                                                                                                        Rédigé du 10 au 11 octobre
+Travail réalisé par Bouquoyoue Bilel du 10 au 11 octobre.
