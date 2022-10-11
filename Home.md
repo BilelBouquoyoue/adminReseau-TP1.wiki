@@ -56,8 +56,17 @@
 3. Nommez le et donnez lui un ID.
 4. Allez dans les paramètres des machines virtuelles.
 5. Changer leur adaptateur réseau 1 par le vlan qui leur correspond.
-6. Créez une nouvelle machine virtuelle en suivant les mêmes étapes que pour les précédentes.
-7. Allez dans les paramètres de cette machine virtuelle et ajoutez lui deux nouveaux adaptateurs réseaux (les deux vlans).
+
+![image](https://user-images.githubusercontent.com/56070747/195055720-f291883f-ad92-4bb5-b145-24ac941660bb.png)
+
+### Le routage
+
+1. Créez une nouvelle machine virtuelle en suivant les mêmes étapes que pour les précédentes.
+2. Allez dans les paramètres de cette machine virtuelle et ajoutez lui deux nouveaux adaptateurs réseaux (les deux vlans).
+3. Activez le routage en allant dans le fichier **sysctl.conf**.
+4. Modifiez la ligne correspondante par `net.ipv4.ip_forward = 1` (ajoutez là si elle n'est pas déjà présente).
+5. Entrez dans la console `sysctl -p /etc/sysctl.conf`
+6. Ensuite, entrez `service network restart`.
 
 
 
