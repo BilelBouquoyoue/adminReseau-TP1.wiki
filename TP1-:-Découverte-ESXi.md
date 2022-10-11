@@ -45,10 +45,6 @@ Allez dans processeur, et décocher la première case.
 
 1. Démarrez la VM et réalisez la procédure d'installation de CENTOS7.
 2. Ensuite, choisissez un mot de passe pour l'administrateur et créez un utilisateur.
-
-![image](https://user-images.githubusercontent.com/56070747/195051776-4945ea6a-d1df-45ec-b258-c5a2cf605f1e.png)
-
-
 3. Installez un navigateur web sur la machine client afin de tester la connexion avec le serveur web ([Lynx](https://installati.one/centos/7/lynx/) fera l'affaire : `sudo yum -y install lynx`)
 4. Sur la machine serveur, installer un serveur web (`sudo yum install httpd`), ensuite lancez le avec (`systemctl start httpd`).
 5. Entrez dans la commande de vos machines virtuelles, `sudo nmtui`
