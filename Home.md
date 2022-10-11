@@ -29,6 +29,18 @@
 
 6. Si le problème est présent, réinstaller complétement ESXi mais au démarrage, appuyez sur shift+O afin d'entrer dans les boot options.
 7. Complétez la ligne de commande afin qu'elle ressemble à ceci `runweasel cdromboot systemMediaSize=min`.
+8. Vous pouvez maintenant recréer la machine virtuelle.
+9. Créez en une deuxième qui servira de serveur (la première étant le client).
+
+### Installation des machines virtuelles
+
+1. Démarrez la VM et réalisez la procédure d'installation de CENTOS7.
+2. Ensuite, choisissez un mot de passe pour l'administrateur et créez un utilisateur.
+
+![image](https://user-images.githubusercontent.com/56070747/195051776-4945ea6a-d1df-45ec-b258-c5a2cf605f1e.png)
+
+
+3. Installez un navigateur web sur la machine client afin de tester la connexion avec le serveur web ([Lynx](https://installati.one/centos/7/lynx/) fera l'affaire : `sudo yum -y install lynx`)
 
 
 
