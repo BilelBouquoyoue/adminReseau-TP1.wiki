@@ -28,7 +28,7 @@
 ![image](https://user-images.githubusercontent.com/56070747/195046704-dd2f4f38-d97c-4fb8-9667-5c8eada7a166.png)
 
 6. Si le problème est présent, réinstaller complétement ESXi mais au démarrage, appuyez sur shift+O afin d'entrer dans les boot options.
-7. Complétez la ligne de commande afin qu'elle ressemble à ceci (runweasel cdromboot systemMediaSize=min).
+7. Complétez la ligne de commande afin qu'elle ressemble à ceci `runweasel cdromboot systemMediaSize=min`.
 
 
 
