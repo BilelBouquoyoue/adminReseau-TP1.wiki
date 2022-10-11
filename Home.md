@@ -7,10 +7,10 @@
 1. Ouvrir VMWare 
 2. Créer une nouvelle machine virtuelle
 3. Utilisez l'image ISO appropriée (à télécharger [ici](https://customerconnect.vmware.com/en/evalcenter?p=free-esxi7)).
-
-3.1 Un problème peut survenir, parlant de virtualize, si c'est le cas, sur VMWare allez sur votre machine, et éditez ces paramètres.
-
-3.2 Allez dans processeur, et décocher la première case. 
+`
+Un problème peut survenir, parlant de virtualize, si c'est le cas, sur VMWare allez sur votre machine, et éditez ces paramètres.
+Allez dans processeur, et décocher la première case. 
+`
 
 ![image](https://user-images.githubusercontent.com/56070747/195057184-5e6579d9-c5fa-4ac7-b5c3-a348b091b70e.png)
 
