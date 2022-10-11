@@ -41,6 +41,21 @@
 
 
 3. Installez un navigateur web sur la machine client afin de tester la connexion avec le serveur web ([Lynx](https://installati.one/centos/7/lynx/) fera l'affaire : `sudo yum -y install lynx`)
+4. Sur la machine serveur, installer un serveur web (`sudo yum install httpd`), ensuite lancez le avec (`systemctl start httpd`).
+5. Entrez dans la commande de vos machines virtuelles, `sudo nmtui`
+6. Modifier -> changez l'adresse ipv4 afin qu'elle corresponde au vlan.
+
+### Configuration du switch 
+
+1. Retournez sur VMWare ESXi et allez dans 'Mise en réseau'.
+2. Ajoutez un groupe de ports.
+3. Nommez le et donnez lui un ID.
+4. Allez dans les paramètres des machines virtuelles.
+5. Changer leur adaptateur réseau 1 par le vlan qui leur correspond.
+6. Créez une nouvelle machine virtuelle en suivant les mêmes étapes que pour les précédentes.
+7. Allez dans les paramètres de cette machine virtuelle et ajoutez lui deux nouveaux adaptateurs réseaux (les deux vlans).
+
+
 
 
 
