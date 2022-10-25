@@ -8,3 +8,4 @@
 
 ## TP2
 * https://www.diskinternals.com/vmfs-recovery/vmware-template-vs-clone/
+* https://docs.ovh.com/fr/private-cloud/vmware-vmotion-new/#:~:text=vMotion%20est%20une%20migration%20%C3%A0,au%20sein%20du%20m%C3%AAme%20Cluster
