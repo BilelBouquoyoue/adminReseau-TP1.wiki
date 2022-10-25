@@ -1,8 +1,17 @@
 # Les étapes : 
 1. Via OpenVPN rendez-vous sur vcenter de l'ephec et connectez vous via les identifiants qui vont ont été donnés (le lien: https://vcenter.ephec-ti.lab/)
 2. Créer une nouvelle machine virtuelle
+
+![image](https://user-images.githubusercontent.com/56070747/197658004-de033fd8-ce70-40cd-a912-3a12f117ce89.png)
+
 3. Choisissez un stockage (vsanDatastore) et une ressource unique
+
+![image](https://user-images.githubusercontent.com/56070747/197658017-3fbe168c-6b32-49da-b0ae-4d61bccc81b5.png)
+
 4. En tant qu'OS prenez VMware ESXi 7.0
+
+![image](https://user-images.githubusercontent.com/56070747/197658028-82f2c4cf-b48c-4503-9d68-51b455904a40.png)
+
 5. Vous devez ensuite choisir l'ISO et le matériel de la VM
 6. Paramétrez les adresses Ip, mask, dns et le hostname à l'aide de la console Vcenter
 7. Ajouter un nouveau cluster dans le datacenter et activez la haute disponibilté et DRS
