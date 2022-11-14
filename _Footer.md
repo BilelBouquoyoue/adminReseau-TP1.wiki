@@ -1,1 +1,1 @@
-Travail réalisé par Bouquoyoue Bilel du 10 au 11 octobre.
+Travail réalisé par Bouquoyoue Bilel, Simon Kinet et Christopher Fauconnier du 10 au 11 octobre.
