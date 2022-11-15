@@ -76,3 +76,4 @@ Sur chacun des hôtes, rendez-vous dans "Configurer" -> "Adaptateurs VMkernel"
 On coche l'option "vMotion"  
 ![image](https://user-images.githubusercontent.com/64019350/201893183-2659d84d-74ac-4861-b252-5189d85ff7e2.png)
 
+## Validation
