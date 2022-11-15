@@ -82,8 +82,7 @@ La machine virtuelle est créée sur l'hôte 10.128.2.9
 
 ![image](https://user-images.githubusercontent.com/64420845/201905468-6f7e6c17-115c-4d78-941b-8d4fb294505c.png)
 
-Utilisez les mêmes paramètres ci-dessous : (Pour la création de VM voir <link>)
-
+Utilisez les mêmes paramètres ci-dessous : (Pour la création de VM voir [ici](../TP2%203A-ESXi----vCenter#Créer%20une%20nouvelle%20machine%20virtuelle))
 ![image](https://user-images.githubusercontent.com/64420845/201905701-a5dfe64e-8c78-403f-95e5-62d6cb0cf9a3.png)
 
 Une fois que la machine a été créée et paramétrée, il faut migrer de l'hôte 10.128.2.9 vers 10.128.2.8 : 
