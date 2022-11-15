@@ -1,1 +1,1 @@
-Travail réalisé par Bouquoyoue Bilel, Simon Kinet et Christopher Fauconnie.
+Travail réalisé par Bouquoyoue Bilel, Simon Kinet et Christopher Fauconnier.
