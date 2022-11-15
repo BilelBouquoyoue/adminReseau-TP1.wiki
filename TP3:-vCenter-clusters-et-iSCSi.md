@@ -77,3 +77,20 @@ On coche l'option "vMotion"
 ![image](https://user-images.githubusercontent.com/64019350/201893183-2659d84d-74ac-4861-b252-5189d85ff7e2.png)
 
 ## Validation
+
+La machine virtuelle est créée sur l'hôte 10.128.2.9 
+
+![image](https://user-images.githubusercontent.com/64420845/201905468-6f7e6c17-115c-4d78-941b-8d4fb294505c.png)
+
+Utilisez les mêmes paramètres ci-dessous : (Pour la création de VM voir <link>)
+
+![image](https://user-images.githubusercontent.com/64420845/201905701-a5dfe64e-8c78-403f-95e5-62d6cb0cf9a3.png)
+
+Une fois que la machine a été créée et paramétrée, il faut migrer de l'hôte 10.128.2.9 vers 10.128.2.8 : 
+On se fait clique droit sur la VM -> Migrer 
+
+![image](https://user-images.githubusercontent.com/64420845/201906117-7c409269-e2f5-4b4a-9454-37b1a481f43d.png)
+
+1. On sélectionne : Modifier uniquement la ressource de calcul 
+2. On sélectionne : L'hôte vers lequel on veut migrer 
+3. On garde les paramètres par défaut
