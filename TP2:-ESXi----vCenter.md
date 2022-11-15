@@ -13,7 +13,18 @@
 ![image](https://user-images.githubusercontent.com/56070747/197658028-82f2c4cf-b48c-4503-9d68-51b455904a40.png)
 
 ## 5. Vous devez ensuite choisir l'ISO et le matériel de la VM
+### Le matériel :  
+![image](https://user-images.githubusercontent.com/64019350/201868866-65e4204e-c88f-4ee5-a785-700642bfa022.png)
+### L'ISO se trouve dans le dossier vsanDatastore puis s'ensuit l'image que voici : 
+![image](https://user-images.githubusercontent.com/64019350/201869030-248afe78-8f97-4126-8443-471b22857743.png)
+
 ## 6. Paramétrez les adresses Ip, mask, dns et le hostname à l'aide de la console Vcenter
+Une fois la machine installée, nous la démarrons pour accéder à la console  
+![image](https://user-images.githubusercontent.com/64019350/201869485-d4457797-f78f-4be2-be81-270b48e97c93.png)
+![image](https://user-images.githubusercontent.com/64019350/201869608-9cb7edf5-d1ed-4b20-8a58-9ca8b18a626b.png)  
+Nous arrivons sur cet écran :  
+![image](https://user-images.githubusercontent.com/64019350/201869996-2a395e2e-eaa0-4e1d-b7e3-ef29e116bbf2.png)  
+Direction ```Configure Management Network```  pour rentrer les adresses fournies par la feuille d'adressage de tp.
 ![image](https://user-images.githubusercontent.com/64420845/201707345-1fd131d4-e9e9-4d5e-a05b-bd2a8d2c80f8.png)
 
 ## 7. Ajouter un nouveau cluster dans le datacenter et activez la haute disponibilité et DRS
