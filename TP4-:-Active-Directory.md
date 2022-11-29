@@ -20,8 +20,29 @@
 
 ### 7. Installation d’un Domain Controller sur Windows Server
 
-Création d'une vm windows server (Pour revoir les étapes ici)
+Création d'une vm windows server (Pour la création de VM voir [ici](https://github.com/BilelBouquoyoue/adminReseau-TP1/wiki/TP2:-ESXi----vCenter#2-cr%C3%A9er-une-nouvelle-machine-virtuelle))  
+Avec comme paramètres : 
+- 2 coeurs 
+- 2 Go RAM
+- 60 Go Disque
+Ne pas oublier de récupérer l'iso dans la datastore (fichier SERVER_EVAL_x64FRE_en-us.iso)
+    
 ![image](https://user-images.githubusercontent.com/64420845/204498686-aeea6951-0220-45ce-bc7c-2a2f72cf3012.png)
 
 
-# Installation de VMware Tools
+### 8. Installation de VMware Tools
+#### 1. Après avoir créer la VM, en lançant on tombe sur cette fenêtre. On séléctionne SATA 0 : 
+  
+![image](https://user-images.githubusercontent.com/64420845/204503942-2968e92e-c74f-4222-8bcc-7f7346a24a3b.png)
+
+#### 2. Configurer le fuseau horaire : 
+  
+![image](https://user-images.githubusercontent.com/64420845/204505810-2c315e49-91f8-4398-8042-33b5ca19d890.png)
+
+#### 3. On séléctionne la version "Standard Deskstop Experience" : 
+  
+![image](https://user-images.githubusercontent.com/64420845/204506355-65096de1-0b15-489d-b2f7-7b12c0252471.png)
+
+#### 4. Pour le type d'installation, on doit obligatoirement choisir la version custom (l'autre version n'est pas disponible)
+
+
