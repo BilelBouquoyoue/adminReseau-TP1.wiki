@@ -12,3 +12,6 @@
 ![image](https://user-images.githubusercontent.com/56070747/204442605-f4233d70-5ea0-480e-876b-3af749583115.png)
 
 ### 6. Cocher les 3 paramètres de sécurité 
+![image](https://user-images.githubusercontent.com/56070747/204445546-a4c61cd8-2b87-47e3-8838-34f432ad08c1.png)
+
+# Installation de VMware Tools
