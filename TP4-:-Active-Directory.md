@@ -79,6 +79,43 @@ Il faudra ajouter les features suivant :
 
 # 3. Gestion de l’AD avec la console ADUC
 
+### 1. Création des Organizational Units
+
+#### On va dans Server Manager -> Tools -> Active Directory Users and Computer
+#### Dans la barre de navigation on trouve un bouton "Create a Organizational Unit" :
+  
+![image](https://user-images.githubusercontent.com/64420845/204524940-0a26ccaf-5026-48cb-8598-1b31c1534995.png)
+
+#### On va donc créer 3 Organizational Units : 
+#### - utilisateurs
+#### - groupes 
+#### - ordinateurs
+
+### 2. Création d'un utilisateur (via la barre de navigation)
+
+![image](https://user-images.githubusercontent.com/64420845/204525894-ebd62742-caca-40e6-b88d-fc42b2384897.png)
+
+### 3. Création d'un groupe (via la barre de navigation)
+
+![image](https://user-images.githubusercontent.com/64420845/204526752-d82de902-fdea-48b1-91de-60c24527470f.png)
+
+### 4. Ensuite il faut ajouter l'utilisateur dans le groupe étudiants
+
+![image](https://user-images.githubusercontent.com/64420845/204527567-76dc5aa3-b985-46c9-85ee-9e8abad02fea.png)
+
+### 3. On crée une machine virtuelle Windows (poste client) (Pour la création de VM voir [ici](https://github.com/BilelBouquoyoue/adminReseau-TP1/wiki/TP2:-ESXi----vCenter#2-cr%C3%A9er-une-nouvelle-machine-virtuelle))  
+
+![image](https://user-images.githubusercontent.com/64420845/204529435-dd44e807-3148-4d56-bc63-63811936777a.png)
+
+### 4. On reconfigure l'AD comme serveur DNS 
+
+![image](https://user-images.githubusercontent.com/64420845/204534075-07abb82e-7965-4d7e-b5fd-6ce3c2ad2482.png)
+
+### 5. Déplacer dans l'OU "ordinateurs"
+
+### 6. Vérifiez que vous savez vous connecter sur ce poste client avec votre compte d’administrateur de domaine
+
+
 
 
 
