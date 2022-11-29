@@ -1,4 +1,4 @@
-# Pré-requis
+# 1. Pré-requis
 ### 1. Rendez-vous sur Vsphere et allez sur votre VM
 ### 2. Cliquer sur Action et modifier les paramètres adaptateur réseau afin d'avoir EsxStudents
 ![image](https://user-images.githubusercontent.com/56070747/204442845-6888f9f4-3583-4cd7-af26-a4ec41459b06.png)
@@ -30,7 +30,7 @@ Ne pas oublier de récupérer l'iso dans la datastore (fichier SERVER_EVAL_x64FR
 ![image](https://user-images.githubusercontent.com/64420845/204498686-aeea6951-0220-45ce-bc7c-2a2f72cf3012.png)
 
 
-### 8. Installation de VMware Tools
+# 2. Installation d’un Domain Controller sur Windows Server
 #### 1. Après avoir créer la VM, en lançant on tombe sur cette fenêtre. On séléctionne SATA 0 : 
   
 ![image](https://user-images.githubusercontent.com/64420845/204503942-2968e92e-c74f-4222-8bcc-7f7346a24a3b.png)
@@ -44,5 +44,42 @@ Ne pas oublier de récupérer l'iso dans la datastore (fichier SERVER_EVAL_x64FR
 ![image](https://user-images.githubusercontent.com/64420845/204506355-65096de1-0b15-489d-b2f7-7b12c0252471.png)
 
 #### 4. Pour le type d'installation, on doit obligatoirement choisir la version custom (l'autre version n'est pas disponible)
+#### La machine redémarrera toute seule après l'installation, ensuite on configure un mot de passe personnalisé.
+
+#### 5. Configuration de l'adresse IP statique du serveur
+  
+![image](https://user-images.githubusercontent.com/64420845/204513859-53497bdf-06a5-40c0-9937-1c0d35d917ca.png)
+
+#### 6. Configuration des rôles et des features (La page sera ouverte par défaut au lancement)
+
+![image](https://user-images.githubusercontent.com/64420845/204514264-c9f2df8e-844f-496b-9a32-01a5402b6100.png)
+
+Il faudra ajouter les features suivant :
+- Active Directory Domain Service
+- DNS
+- DHCP
+- DFS Namespaces
+- DFS Replication 
+
+![image](https://user-images.githubusercontent.com/64420845/204516636-c93fdac0-33d7-4857-bf88-921af626be77.png)
+
+
+#### 7. Promouvoir le serveur en tant que "Domain controller" : 
+  
+![image](https://user-images.githubusercontent.com/64420845/204520129-2ac98464-617c-477e-bd88-46c65ab6f7eb.png)
+
+#### Ajoutez une nouvelle forest : 
+![image](https://user-images.githubusercontent.com/64420845/204521767-1d4cd979-2a00-4219-b8ca-63ede6ec6b1d.png)
+
+#### Il faudra créer un mot de passe et ensuite laisser les paramètres par défaut 
+
+#### Vous pouvez tester la commande dcdiag et dcdiag /test:DNS pour vérifier l'installation
+
+![image](https://user-images.githubusercontent.com/64420845/204523852-5a8c7641-3f63-4a83-8815-789134887806.png)
+
+# 3. Gestion de l’AD avec la console ADUC
+
+
+
 
 
