@@ -10,3 +10,5 @@
 
 ### 5. Dans mise en réseau changer le vlan de VM NETWORK en 103 
 ![image](https://user-images.githubusercontent.com/56070747/204442605-f4233d70-5ea0-480e-876b-3af749583115.png)
+
+### 6. Cocher les 3 paramètres de sécurité 
