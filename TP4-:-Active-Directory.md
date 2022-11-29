@@ -5,6 +5,7 @@
 ![image](https://user-images.githubusercontent.com/56070747/204442726-2c02499f-bea3-46da-a401-b1ab56aa178c.png)
 
 4. Rendez-vous à l'IP de l'ESXi 
+
 ![image](https://user-images.githubusercontent.com/56070747/204442629-e48556bf-c942-4260-9947-fc79f8c4c5e2.png)
 
 5. Dans mise en réseau changer le vlan de VM NETWORK en 103 
