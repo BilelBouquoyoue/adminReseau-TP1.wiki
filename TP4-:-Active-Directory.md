@@ -4,7 +4,7 @@
 ![image](https://user-images.githubusercontent.com/56070747/204442845-6888f9f4-3583-4cd7-af26-a4ec41459b06.png)
 
 3. Modifier les paramètres du réseau des ESX en mettant comme VLAN 101
-![image](https://user-images.githubusercontent.com/56070747/204442726-2c02499f-bea3-46da-a401-b1ab56aa178c.png)
+`![image](https://user-images.githubusercontent.com/56070747/204442726-2c02499f-bea3-46da-a401-b1ab56aa178c.png)`
 
 4. Rendez-vous à l'IP de l'ESXi 
 
