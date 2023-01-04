@@ -80,16 +80,16 @@ On coche l'option "vMotion"
 
 La machine virtuelle est créée sur l'hôte 10.128.2.9 
 
-![image](https://user-images.githubusercontent.com/64420845/201905468-6f7e6c17-115c-4d78-941b-8d4fb294505c.png)
+![image](https://user-images.githubusercontent.com/64420845/210647992-1c90d661-9a6a-4b95-8e3d-c56105903320.png)
 
 Utilisez les mêmes paramètres ci-dessous : (Pour la création de VM voir [ici](https://github.com/BilelBouquoyoue/adminReseau-TP1/wiki/TP2:-ESXi----vCenter#2-cr%C3%A9er-une-nouvelle-machine-virtuelle))
 
-![image](https://user-images.githubusercontent.com/64420845/201905701-a5dfe64e-8c78-403f-95e5-62d6cb0cf9a3.png)
+![image](https://user-images.githubusercontent.com/64420845/210648225-a9898abe-0661-42e8-88b3-e9e2a186bcfe.png)
 
 Une fois que la machine a été créée et paramétrée, il faut migrer de l'hôte 10.128.2.9 vers 10.128.2.8 : 
 On se fait clique droit sur la VM -> Migrer 
 
-![image](https://user-images.githubusercontent.com/64420845/201906117-7c409269-e2f5-4b4a-9454-37b1a481f43d.png)
+![image](https://user-images.githubusercontent.com/64420845/210648351-f56ca761-ea10-455b-b448-1294eef9f57e.png)
 
 1. On sélectionne : Modifier uniquement la ressource de calcul 
 2. On sélectionne : L'hôte vers lequel on veut migrer 
