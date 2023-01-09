@@ -27,3 +27,5 @@
 * http://powerd911.guru/quest-ce-quun-oid/
 * https://docs.librenms.org/Installation/Install-LibreNMS/
 * https://ixnfo.com/en/installing-mib-in-ubuntu-and-solving-the-error-snmp-cannot-find-module.html
+* https://fr.wikipedia.org/wiki/Simple_Network_Management_Protocol
+* https://www.noction.com/blog/snmp-traps-expliques
