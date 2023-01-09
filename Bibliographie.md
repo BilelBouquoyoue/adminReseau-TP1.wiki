@@ -9,3 +9,15 @@
 ## TP2
 * https://www.diskinternals.com/vmfs-recovery/vmware-template-vs-clone/
 * https://docs.ovh.com/fr/private-cloud/vmware-vmotion-new/#:~:text=vMotion%20est%20une%20migration%20%C3%A0,au%20sein%20du%20m%C3%AAme%20Cluster
+
+## TP3
+* https://www.nakivo.com/blog/configuring-vmware-esxi-cluster/
+
+## TP4
+* https://www.it-connect.fr/chapitres/comment-creer-sa-premiere-gpo/
+* https://rdr-it.com/windows-serveur-2022-installater-controleur-de-domaine-active-directory/
+
+## TP6
+* http://powerd911.guru/quest-ce-quun-oid/
+* https://docs.librenms.org/Installation/Install-LibreNMS/
+* https://ixnfo.com/en/installing-mib-in-ubuntu-and-solving-the-error-snmp-cannot-find-module.html
