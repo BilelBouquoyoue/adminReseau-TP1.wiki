@@ -17,6 +17,12 @@
 * https://www.it-connect.fr/chapitres/comment-creer-sa-premiere-gpo/
 * https://rdr-it.com/windows-serveur-2022-installater-controleur-de-domaine-active-directory/
 
+## TP5 
+* https://learn.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2
+* https://social.technet.microsoft.com/wiki/contents/articles/12031.active-directory-pow
+* https://openclassrooms.com/fr/courses/6344196-planifiez-vos-taches-avec-des-script
+* https://www.it-connect.fr/cours/administrer-active-directory-avec-powershell/
+
 ## TP6
 * http://powerd911.guru/quest-ce-quun-oid/
 * https://docs.librenms.org/Installation/Install-LibreNMS/
