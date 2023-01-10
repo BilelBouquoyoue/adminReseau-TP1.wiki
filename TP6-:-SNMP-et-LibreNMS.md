@@ -35,13 +35,12 @@ La console nous affiche la description de l'hôte (Cisco)
 </details>
 
 Si cela ne marche pas et qu'il y a un message dans lequel il est écrit que SNMP ne peut pas trouver les modules, entrez ces commandes :
-`sudo apt-get install snmp-mibs-downloader 
-
-sudo download-mibs
-
-sudo sed -i "s/^\(mibs *:\).*/#\1/" /etc/snmp/snmp.conf
-
-sudo service snmpd restart`
+`
+1. sudo apt-get install snmp-mibs-downloader 
+2. sudo download-mibs
+3. sudo sed -i "s/^\(mibs *:\).*/#\1/" /etc/snmp/snmp.conf
+4. sudo service snmpd restart
+`
 
 
 Pour obtenir d'autres informations telles que la personne de contact et l'emplacement 
