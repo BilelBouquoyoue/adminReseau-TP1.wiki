@@ -132,10 +132,22 @@ Foreach($user in $users) {
 ```
 
 Voici les commandes pour faire fonctionner les scripts : 
-- Création des comptes utilisateurs : ```test```
-- Désactivation des comptes utilisateurs : ```test```
-- Déblocage d'un compte utilisateur : ```test```
-- Modification des infos de comptes utilisateurs : ```test```
+- Création des comptes utilisateurs : 
+```
+powershell C:\Users\Administrator\Documents\creation\creationUser.ps1 C:\Users\Administrator\Documents\creation\Utilisateurs.csv
+```
+- Désactivation des comptes utilisateurs : 
+```
+powershell C:\Users\Administrator\Documents\desactivation\desactivation.ps1 C:\Users\Administrator\Documents\desactivation\Utilisateurs.csv
+```
+- Déblocage d'un compte utilisateur : 
+```
+powershell C:\Users\Administrator\Documents\deblocage\deblocage.ps1 C:\Users\Administrator\Documents\deblocage\Utilisateurs.csv
+```
+- Modification des infos de comptes utilisateurs : 
+```
+powershell C:\Users\Administrator\Documents\modification\desactivation.ps1 C:\Users\Administrator\Documents\modification\Utilisateurs.csv
+```
 
 # 4. Automatisation
 Création d'une tâche automatisée sur votre serveur pour que le script de création des utilisateurs
@@ -152,8 +164,14 @@ tourne automatiquement toutes les heures.
 ## 4. Bien cocher "Repeat task "1 hour" et "Indefinely"
 ![image](https://user-images.githubusercontent.com/64420845/211416993-f15e5b59-0173-49d2-89ad-cbbeb14d5eb3.png)
 
-## 5. New action "Start a program", add arguments "cmd"
+## 5. New action "Start a program", add arguments "chemin vers la commande comme expliqué plus haut"
 ![image](https://user-images.githubusercontent.com/64420845/211417401-88481295-d03c-485e-9086-5686b6e59c72.png)
 
 ## 6. Ici on voit que les tâches ont bien été crées 
 ![image](https://user-images.githubusercontent.com/64420845/211417881-89ccbbf4-d4f3-4b0f-93ae-914b437a0bd4.png)
+
+# Procédure Exemple 
+Etape 1 : Je rajoute une ligne selon ma structure de fichier dans le fichier CSV ->Dossier/Utilisateurs (Attention à ne pas oublier les ;)  
+Etape 2 : Je me dirige dans mon cmd  
+Etape 3 : Je lance une des commandes citées plus hauts (pas besoin de changer de répertoire, vu qu'on donne le chemin complet)
+Etape 4 : On peut voir le résultat  
