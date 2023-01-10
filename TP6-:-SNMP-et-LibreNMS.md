@@ -109,6 +109,33 @@ Et nous le remplissons avec nos informations
 ![image](https://user-images.githubusercontent.com/64019350/211428174-81f276a3-8697-4746-914f-51c41e085823.png)
 </details>
 
+# 4. Approfondissement
+### OID (Object Identifier) et MIB (Message Information Base)
+Les OID sont des clés permettant d'identifier des objets dans une base de données. Ils correspondent à une interface physique chacun et sont organisés hiérarchiquement sous forme de noeuds.  
+Le mécanisme d'OID permet à un serveur ou utilisateur de chercher un objet sans connaitre son emplacement physique.  
+
+Les MIB sont des fichiers descriptifs des objets du protocole SNMP. Ils ont une structure semblable à une base de données d'où le nom Management Information Base.  
+C'est le rôle de l'utilisateur de faire l'interface entre les informations récupérables et le langage SNMP.
+
+### Authentification et community
+Community est le nom de la chaine de caractères utilisé pour accéder aux données d'un appareil dans une requête SNMP.  
+Les appareils contiennent une community string par défaut, 'public' est très répandue et nécessite donc d'être changée si l'on souhaite améliorer la sécurité.  
+L'authentification vers un appareil se passe donc avec la community string. La sécurité n'étant pas optimale, plusieurs versions ont vues le jour:
+- SNMPv1: elle utilise des chaines de caractère en read-only et read-write non-cryptées
+- SNMPv2: version améliorée de SNMPv1 qui ajoute des types de données 64bits, toujours non-cryptées
+- SNMPv3: ajout du cryptage
+
+### SNMPv3
+L'avantage de SNMPv3 sur les deux autres versions se joue au niveau de la sécurité. Il ajoute de la cryptographie à la technologie SNMP ce qui était un des points faibles de la V2. Grâce à la version 3, on peut désormais limiter l'accès aux informations pour certains utilisateurs. 
+L'User-based Security Model permet de gérer l'authentification des utilisateurs, le chiffrement des paquets SNMP et le timeStamp. 
+Le View-Based Access Control Model permet de gérer les droits d'accès de lecture et d'écriture des différents utilisateurs. 
+* NANP : Sans authentification ni confidentialité
+* ANP : Avec authentification sans confidentialité
+* AP : Avec authentification et confidentialité
+
+### SNMP Traps
+Ce sont des messages SNMP qui permettent aux agents de signaler un problème au manager. Le message contient un OID (Identifiant de l'objet) qui permet au manager de directement comprendre de quel problème il s'agit en consultant la MIB. Il existe un deuxième type de Trap SNMP, dans lequel l'agent envoi aussi des données concernant le problème afin que le manager les traite.
+
 # Sources
 - https://blog.cedrictemple.net/239-faire-des-requetes-snmp-en-ligne-de-commande-sous-linux/#:~:text=En%20fait%20c'est%20simple,n'aurez%20pas%20de%20r%C3%A9ponse. 
 - https://www.pcwdld.com/snmpwalk-examples-commands
@@ -117,3 +144,6 @@ Et nous le remplissons avec nos informations
 -https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04
 - https://docs.librenms.org/Installation/Docker/
 - https://github.com/librenms/docker
+- https://www.techtarget.com/whatis/definition/object-ID-OID
+- https://www.loriotpro.com/Products/On-line_Documentation_V8/LoriotProDoc_FR/C3-Introduction_to_Network_Supervision/C3-E5_MIB_FR.htm
+- https://www.dnsstuff.com/snmp-community-string
