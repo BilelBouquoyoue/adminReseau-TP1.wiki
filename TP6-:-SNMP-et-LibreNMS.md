@@ -27,7 +27,7 @@ Normalement la console devrait afficher un grand nombre de lignes car il s'agit 
 
 ![image](https://user-images.githubusercontent.com/64019350/211409210-b6996416-a299-4564-aa3d-2a0202d16bf7.png)  
 la console renvoie l'OID qui nous intéresse et avec lequel nous allons pouvoir interagir.  
-`snmpwalk -v 2c -c public 10.0.0.201 .1.3.6.1.2.1.1.1`
+`snmpwalk -v2c -c public 10.0.0.201 .1.3.6.1.2.1.1.1`
 <details><summary>Capture d'écran</summary>
 
 ![image](https://user-images.githubusercontent.com/64019350/211410567-0e38d490-b41a-4745-b4d2-fcfa7695d831.png)  
